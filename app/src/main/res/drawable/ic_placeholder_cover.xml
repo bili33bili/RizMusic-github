@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder cover bawaan: latar gelap bergradien + not musik -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:pathData="M0,0h512v512h-512z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="512"
+                android:endY="512"
+                android:type="linear">
+                <item android:color="#FF34343A" android:offset="0.0" />
+                <item android:color="#FF161618" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <group
+        android:scaleX="3.5"
+        android:scaleY="3.5"
+        android:translateX="67"
+        android:translateY="77.5">
+        <path
+            android:fillColor="#FF5A5A63"
+            android:pathData="M32,72 a9,6.4 -18 1,0 18,0 a9,6.4 -18 1,0 -18,0 Z" />
+        <path
+            android:fillColor="#FF5A5A63"
+            android:pathData="M58,65 a9,6.4 -18 1,0 18,0 a9,6.4 -18 1,0 -18,0 Z" />
+        <path
+            android:fillColor="#FF5A5A63"
+            android:pathData="M47,34 H50.5 V72 H47 Z" />
+        <path
+            android:fillColor="#FF5A5A63"
+            android:pathData="M72.5,27 H76 V65 H72.5 Z" />
+        <path
+            android:fillColor="#FF5A5A63"
+            android:pathData="M47,32 L76,24 V32 L47,40 Z" />
+    </group>
+</vector>

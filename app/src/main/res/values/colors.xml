@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="riz_bg">#FF0B0B0C</color>
+    <color name="riz_surface">#FF161618</color>
+    <color name="riz_accent">#FFFF5B3A</color>
+</resources>

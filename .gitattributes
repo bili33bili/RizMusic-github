@@ -1,0 +1,13 @@
+# Normalisasi akhir baris. Script Termux wajib LF (CRLF membuat bash error).
+* text=auto
+*.sh text eol=lf
+*.kt text eol=lf
+*.gradle text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+
+# Biner
+*.keystore binary
+*.jar binary
+*.png binary
+*.jpg binary

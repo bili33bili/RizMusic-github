@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Seluruh penyimpanan, agar file lagu di folder mana pun bisa dibagikan -->
+    <root-path name="root" path="." />
+</paths>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema utama (gelap, tanpa action bar; UI sepenuhnya Compose) -->
+    <style name="Theme.RizMusic" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/riz_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">@color/riz_accent</item>
+    </style>
+
+    <!-- Tema splash screen (SplashScreen API, kompatibel Android 8+) -->
+    <style name="Theme.RizMusic.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/riz_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.RizMusic</item>
+    </style>
+</resources>

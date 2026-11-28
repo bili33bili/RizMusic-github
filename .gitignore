@@ -1,0 +1,24 @@
+# Gradle / build
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hasil build
+*.apk
+*.aab
+
+# Keystore: hanya kunci debug publik (app/debug.keystore) yang boleh di-commit
+*.jks
+*.keystore
+!app/debug.keystore

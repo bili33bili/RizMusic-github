@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Cache metadata bisa dibuat ulang, tidak perlu di-backup -->
+    <exclude domain="file" path="library_cache.json" />
+</full-backup-content>
